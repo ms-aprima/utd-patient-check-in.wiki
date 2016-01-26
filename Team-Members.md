@@ -13,6 +13,7 @@ Zip Code: 75093
 Phone:    214-284-4661  
 
 ## Amy Kiernan
+### Primary Contact
 E-mail:   amk130230@utdallas.edu  
 Address:  7400 Angel Fire Dr  
 City:     Plano  
