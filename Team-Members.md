@@ -1,3 +1,17 @@
+## Matt Spradley
+### Team Mentor
+E-mail:   mspradley@aprima.com  
+Phone:    214-403-6749  
+
+##Devon Gilbert
+### Primary Technical Contact
+dgilbert@aprima.com  
+
+##Jeff Lott
+### Secondary Technical Contact
+jlott@aprima.com  
+972-533-6263  
+
 ## Kayla Jordan
 E-mail:   kxj120330@utdallas.edu  
 Address:  440 Coit Rd #9317  
