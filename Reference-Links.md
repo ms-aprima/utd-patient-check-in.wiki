@@ -1,5 +1,7 @@
 **Working With Git**
 ***
+[Interactive Git Tutorial](https://try.github.io/levels/1/challenges/1)
+
 [Git Quick Start](https://try.github.io/levels/1/challenges/1)
 
 [Excellent Git tutorials](https://www.atlassian.com/git/)  
