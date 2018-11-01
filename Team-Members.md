@@ -14,11 +14,7 @@ jlott@aprima.com
 972-533-6263  
 
 ## Kayla Jordan
-E-mail:   kxj120330@utdallas.edu  
-Address:  440 Coit Rd #9317  
-City:     Plano  
-Zip Code: 75075  
-Phone:    281-974-6865  
+E-mail:   kxj120330@utdallas.edu
 
 ## Rebecca Dana
 E-mail:   rjd130330@utdallas.edu  
